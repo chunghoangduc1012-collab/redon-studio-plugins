@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "redon-studio": {
+      "type": "http",
+      "url": "https://api.redonstudio.vn/mcp",
+      "headers": { "Authorization": "Bearer ${REDON_API_KEY}" }
+    }
+  }
+}

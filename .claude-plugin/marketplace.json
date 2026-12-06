@@ -1,0 +1,14 @@
+{
+  "name": "redon-studio",
+  "owner": { "name": "Red-On Studio", "url": "https://redonstudio.vn" },
+  "metadata": { "description": "Plugin Red-On Studio: tạo ảnh, video, giọng nói AI bằng ví VND." },
+  "plugins": [
+    {
+      "name": "redon-studio",
+      "source": "./plugins/redon-studio",
+      "description": "Kết nối MCP Red-On Studio kèm kỹ năng chọn model, báo giá, giữ nhân vật qua ảnh tham chiếu.",
+      "version": "1.0.0",
+      "homepage": "https://redonstudio.vn/#mcp"
+    }
+  ]
+}

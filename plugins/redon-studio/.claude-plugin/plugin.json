@@ -1,0 +1,8 @@
+{
+  "name": "redon-studio",
+  "version": "1.0.0",
+  "description": "Tạo ảnh, video, giọng nói AI qua Red-On Studio (Seedance, Veo, Grok Imagine, Nano Banana…), trả bằng ví VND.",
+  "author": { "name": "Red-On Studio", "url": "https://redonstudio.vn" },
+  "homepage": "https://redonstudio.vn/#mcp",
+  "keywords": ["video", "image", "ai", "seedance", "veo", "redon"]
+}

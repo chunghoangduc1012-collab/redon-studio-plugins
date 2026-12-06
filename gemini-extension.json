@@ -1,0 +1,12 @@
+{
+  "name": "redon-studio",
+  "version": "1.0.0",
+  "description": "Tạo ảnh, video, giọng nói AI qua Red-On Studio, trả bằng ví VND.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "redon-studio": {
+      "httpUrl": "https://api.redonstudio.vn/mcp",
+      "headers": { "Authorization": "Bearer $REDON_API_KEY" }
+    }
+  }
+}
